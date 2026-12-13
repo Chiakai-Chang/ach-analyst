@@ -1,0 +1,22 @@
+{
+  "name": "ach-analyst",
+  "displayName": "ACH Analyst",
+  "version": "1.3.0",
+  "description": "Analysis of Competing Hypotheses (Heuer ACH), disconfirmation-first scoring, diagnostic evidence matrix, and exhaustive verification for causal, root-cause, attribution, and fact-checking workflows.",
+  "author": {
+    "name": "Chiakai-Chang",
+    "url": "https://github.com/Chiakai-Chang"
+  },
+  "repository": "https://github.com/Chiakai-Chang/ach-analyst",
+  "license": "MIT",
+  "keywords": [
+    "ach",
+    "analysis-of-competing-hypotheses",
+    "root-cause-analysis",
+    "fact-checking",
+    "osint",
+    "investigation",
+    "agent-skill"
+  ],
+  "skills": "./"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ach-analyst",
+  "interface": {
+    "displayName": "ACH Analyst"
+  },
+  "plugins": [
+    {
+      "name": "ach-analyst",
+      "source": "./",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

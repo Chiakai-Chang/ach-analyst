@@ -1,21 +1,17 @@
 ---
 name: ach-analyst
-description: "Use when 因果/根因/歸因/真偽/預測問題：競合假設×鑑別性計分×窮盡查證×因果敘事收斂。"
-version: 1.2.0
-author: 維護者（方法整合：Heuer ACH＋MECE-Autopilot＋OSINT 偵查迴圈）
+description: "Use for causal, root-cause, attribution, fact-check, or forecasting questions (因果/根因/歸因/真偽/預測/案情研判): evaluates competing hypotheses via disconfirmation scoring (Heuer ACH), diagnostic evidence matrix, and exhaustive verification."
+version: 1.3.0
+author: Chiakai-Chang
 license: MIT
+compatibility: "Pure Markdown + Python 3 stdlib (zero external dependencies)"
 allowed-tools: [read_file, python3, sub-agent delegation]
-metadata:
-  hermes:
-    tags: [analysis, ach, hypothesis, causal-chain, root-cause, fact-check, prediction]
-    related_skills: [mece-autopilot, hypothesis-driven-patrol, osint-methods, systematic-debugging]
 ---
 
-# ACH Analyst（競合假設×因果鏈×窮盡查證）
+# ACH Analyst（競合假設 × 因果鏈 × 窮盡查證）
 
-> 定位＝通用「不確定性收斂」協定：任何「為什麼／怎麼回事／誰做的／是真是假／會怎樣」的問題，用競合假設＋鑑別性計分＋窮盡查證＋因果敘事收斂。**偵查只是其中一個介面卡（profile），不是本體。**
-> 起源：2026-12-13 為第一線偵查工作設計（試寫 TW-001＝上游清空合規波事件），隨即泛化為通用協定。設計理由見 `references/DESIGN.md`。
-> Canonical repo：`github.com/Chiakai-Chang/ach-analyst`（本目錄是其 clone；滾動最佳化＝改→commit+push）。
+> 通用「不確定性收斂」協定：任何「為什麼／怎麼回事／誰做的／是真是假／會怎樣」的問題，用競合假設＋鑑別性計分＋窮盡查證＋因果敘事收斂。**偵查只是其中一個領域介面卡（profile），不是本體。**
+> 設計決策與數學模型見 `references/DESIGN.md`。
 
 ## When to Use（何時用／不用）
 - **用**：因果問題（為什麼 X）、根因分析（怎麼回事）、歸因（誰做的）、真偽查證（訊息是真的嗎）、預測（會怎樣）、案情研判、除錯、研究假設、生活判斷。

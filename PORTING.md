@@ -48,4 +48,4 @@
 1. `SKILL.md` 的「核心四段」＋「三種重量」節（方法論本體）。
 2. `scripts/ach_report.py`（計分引擎）。
 3. `templates/*.csv`（兩表格式）。
-其余（adapters/references）是領域細節與設計脈絡，可選。
+其餘（adapters/references）是領域細節與設計脈絡，可選。

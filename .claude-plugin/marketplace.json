@@ -1,0 +1,18 @@
+{
+  "name": "ach-analyst",
+  "owner": {
+    "name": "Chiakai-Chang"
+  },
+  "plugins": [
+    {
+      "name": "ach-analyst",
+      "source": "./",
+      "description": "Analysis of Competing Hypotheses (Heuer ACH), diagnostic evidence matrix, and exhaustive verification.",
+      "author": {
+        "name": "Chiakai-Chang"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/Chiakai-Chang/ach-analyst"
+    }
+  ]
+}

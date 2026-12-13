@@ -1,0 +1,31 @@
+{
+  "name": "ach-analyst",
+  "version": "1.3.0",
+  "description": "Analysis of Competing Hypotheses (Heuer ACH), disconfirmation-first scoring, diagnostic evidence matrix, and exhaustive verification.",
+  "author": {
+    "name": "Chiakai-Chang"
+  },
+  "homepage": "https://github.com/Chiakai-Chang/ach-analyst",
+  "repository": "https://github.com/Chiakai-Chang/ach-analyst",
+  "license": "MIT",
+  "skills": "./",
+  "interface": {
+    "displayName": "ACH Analyst",
+    "shortDescription": "Competing hypotheses & disconfirmation analysis",
+    "longDescription": "Evaluate competing hypotheses for causal, root-cause, attribution, fact-checking, and forecasting questions using Heuer's Analysis of Competing Hypotheses (ACH), disconfirmation-first scoring, diagnostic variance checks, and structured verification ledgers.",
+    "developerName": "Chiakai-Chang",
+    "category": "Productivity",
+    "capabilities": [
+      "Generate competing hypotheses with falsifiable predictions",
+      "Score evidence matrices by disconfirmation load (REF-sum)",
+      "Track collection coverage and causal chains"
+    ],
+    "defaultPrompt": [
+      "Run ACH analysis on this root-cause bug.",
+      "Evaluate competing hypotheses for who is behind this claim.",
+      "Check if my investigation has blind spots or unverified hypotheses."
+    ],
+    "websiteURL": "https://github.com/Chiakai-Chang/ach-analyst",
+    "supportURL": "https://github.com/Chiakai-Chang/ach-analyst/issues"
+  }
+}
