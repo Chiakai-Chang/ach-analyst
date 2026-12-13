@@ -6,6 +6,10 @@ author: Chiakai-Chang
 license: MIT
 compatibility: "Pure Markdown + Python 3 stdlib (zero external dependencies)"
 allowed-tools: [read_file, python3, sub-agent delegation]
+metadata:
+  hermes:
+    tags: [analysis, ach, hypothesis, causal-chain, root-cause, fact-check, prediction]
+    related_skills: [mece-autopilot, hypothesis-driven-patrol, osint-methods, systematic-debugging]
 ---
 
 # ACH Analyst（競合假設 × 因果鏈 × 窮盡查證）

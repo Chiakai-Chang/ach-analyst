@@ -29,7 +29,7 @@
 
 - **計分引擎與測試套件**：**實測通過**——`tests/` 15/15 測試全綠（含 UTF-8 子行程驗證與正體中文 lint）。
 - **Hermes**：**實測過**——完整跑過 TW-001～TW-003 與多案例驗證。
-- **agy（Antigravity）**：**已安裝於跨工具目錄並完成靜態檢查**，可於新對話直接載入。
+- **agy（Antigravity）**：Plugin manifest（`.agents/plugins/`）與安裝說明已就緒；**本機尚未實際裝入／實測**——本機 agy 技能目錄為 `~/.gemini/config/skills/`（現僅 mece-autopilot），與 README 引用的 `~/.agents/skills/` 跨工具慣例不同。實際載入待實測。
 - **Claude Code / Codex / Pi**：SKILL.md 符合開放 Agent Skills 規格；Codex 端建議搭配按需載入與本機 `unittest` 驗證。
 
 **結論**：內容（方法論＋引擎＋模板）可攜是**設計事實**（純文字＋純 stdlib）；「各 agent 自動載入機制」除 Hermes 外多為**文件推斷**，逐一實測是 ROADMAP 驗證電路的一環。

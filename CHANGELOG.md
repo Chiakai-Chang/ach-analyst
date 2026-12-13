@@ -6,6 +6,18 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 （規劃中：內容深化、更多實測累積、標準檔補齊——見 `references/ROADMAP.md`）
 
+## [1.3.0] - 2026-12-13
+跨平臺發布與產品級檔案（外部重構同步）。
+
+### Added
+- 跨平臺 Plugin manifest：`.claude-plugin/`（plugin＋marketplace）、`.codex-plugin/`（含 interface 顯示欄位）、`.agents/plugins/marketplace.json`——repo 可被 Claude Code／Codex／Agent Skills 市集直接安裝
+- `README.md` 產品級改寫：徽章、協定總覽、多平臺安裝、30 秒實測輸出範例（與引擎實跑一致）、設計原則、目錄結構
+
+### Changed
+- SKILL.md frontmatter 標準化：雙語 description（中英觸發關鍵字）、version 1.3.0、新增 `compatibility`／`allowed-tools` 欄位
+- 去識別化與匿名化：人物→泛稱（委託者／肖某／聯絡人A·B）、案件編號與內部代號泛化（承接 [1.2.0] 正體校訂）
+- 測試強化：`test_ach_report.py` 加 UTF-8 subprocess 驗證；`test_traditional_lint.py` 字表加「權」
+
 ## [1.2.0] - 2026-12-13
 五角色複審面板（mece-autopilot 模式 A：方法論／操作員／跨 agent／魔鬼代言人／使用者席位）收斂改進。
 
